@@ -1,0 +1,7 @@
+images {
+  image: "/main/pixel.png"
+}
+images {
+  image: "/main/circle32.png"
+}
+extrude_borders: 2
