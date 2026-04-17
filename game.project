@@ -22,4 +22,5 @@ scale_mode = stretch
 [project]
 title = defold-box2d-car
 dependencies#0 = https://github.com/d954mas/defold-box2d/archive/refs/tags/1.0.3.zip
+dependencies#1 = https://github.com/britzl/defold-orthographic/archive/refs/tags/3.6.2.zip
 
